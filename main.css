@@ -1,0 +1,170 @@
+BODY
+{
+    FONT-SIZE: x-small;
+    MARGIN-LEFT: 30pt;
+    MARGIN-RIGHT: 30pt;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: cornsilk
+}
+H1
+{
+    FONT-SIZE: medium;
+    FONT-FAMILY: Arial
+}
+H2
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 12pt;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: navajowhite
+}
+H3
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 11pt;
+    MARGIN-LEFT: 18pt;
+    TEXT-INDENT: -18pt;
+    FONT-FAMILY: Arial
+}
+.idl
+{
+    BORDER-RIGHT: thin;
+    PADDING-RIGHT: 10px;
+    BORDER-TOP: thin;
+    PADDING-LEFT: 10px;
+    FONT-SIZE: x-small;
+    PADDING-BOTTOM: 10px;
+    BORDER-LEFT: thin;
+    COLOR: black;
+    LINE-HEIGHT: 12pt;
+    PADDING-TOP: 10px;
+    BORDER-BOTTOM: thin;
+    FONT-FAMILY: 'Lucida Console';
+    BACKGROUND-COLOR: #99ccff
+}
+.cpp
+{
+    BORDER-RIGHT: thin;
+    PADDING-RIGHT: 10px;
+    BORDER-TOP: thin;
+    PADDING-LEFT: 10px;
+    FONT-SIZE: x-small;
+    PADDING-BOTTOM: 10px;
+    BORDER-LEFT: thin;
+    LINE-HEIGHT: 12pt;
+    PADDING-TOP: 10px;
+    BORDER-BOTTOM: thin;
+    FONT-FAMILY: 'Lucida Console';
+    BACKGROUND-COLOR: #99ccff
+}
+.vb
+{
+    BORDER-RIGHT: thin;
+    PADDING-RIGHT: 10px;
+    BORDER-TOP: thin;
+    PADDING-LEFT: 10px;
+    FONT-SIZE: x-small;
+    PADDING-BOTTOM: 10px;
+    BORDER-LEFT: thin;
+    LINE-HEIGHT: 12pt;
+    PADDING-TOP: 10px;
+    BORDER-BOTTOM: thin;
+    FONT-FAMILY: 'Lucida Console';
+    BACKGROUND-COLOR: #99ccff
+}
+.quote
+{
+    PADDING-RIGHT: 3pt;
+    MARGIN-TOP: 0pt;
+    PADDING-LEFT: 3pt;
+    FONT-SIZE: x-small;
+    MARGIN-BOTTOM: 0pt;
+    PADDING-BOTTOM: 3pt;
+    COLOR: black;
+    PADDING-TOP: 3pt;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #99ccff
+}
+.code
+{
+    PADDING-RIGHT: 10px;
+    PADDING-LEFT: 10px;
+    FONT-SIZE: x-small;
+    PADDING-BOTTOM: 10px;
+    PADDING-TOP: 10px;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: bisque
+}
+P
+{
+    FONT-SIZE: x-small;
+    MARGIN-LEFT: 18pt;
+    FONT-FAMILY: Arial
+}
+.noindent
+{
+    FONT-SIZE: x-small;
+    MARGIN-LEFT: 0pt;
+    FONT-FAMILY: Arial
+}
+A:link
+{
+    COLOR: brown
+}
+A:visited
+{
+    COLOR: brown
+}
+A:active
+{
+    COLOR: brown
+}
+.likeheading2
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 12pt;
+    MARGIN-LEFT: 0pt;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: navajowhite
+}
+.contents
+{
+    LINE-HEIGHT: 16pt;
+    LIST-STYLE-TYPE: none
+}
+TABLE
+{
+    FONT-SIZE: 8pt;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #ffcc99
+}
+PRE
+{
+    PADDING-RIGHT: 10px;
+    PADDING-LEFT: 10px;
+    FONT-SIZE: x-small;
+    PADDING-BOTTOM: 10px;
+    MARGIN-LEFT: 18pt;
+    PADDING-TOP: 10px;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: bisque
+}
+H4
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 11pt;
+    MARGIN-LEFT: 10pt;
+    FONT-FAMILY: Arial
+}
+TABLE.cvtable
+{
+    FONT-SIZE: x-small;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #ffcc99
+}
+TABLE.invisible
+{
+    FONT-SIZE: x-small;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: transparent
+}
